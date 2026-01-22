@@ -12,21 +12,19 @@
 
 <ul>
   <li>💼 Desenvolvedor backend com foco em automações e ferramentas internas</li>
-  <li>🛠️ Desenvolvimento de projetos pessoais e soluções para uso interno da empresa</li>
-  <li>📊 Processamento e análise de dados como parte do trabalho diário</li>
+  <li>🛠️ Projetos pessoais e soluções para uso interno da empresa</li>
+  <li>📊 Processamento e análise de dados no dia a dia</li>
   <li>📚 Atualmente estudando JavaScript, Node.js e desenvolvimento de APIs</li>
   <li>🎮 Interesse em computação gráfica e APIs gráficas (OpenGL, Vulkan)</li>
-  <li>🎯 Objetivo: desenvolver continuamente minhas habilidades técnicas e profissionais</li>
+  <li>🎯 Objetivo: evoluir continuamente minhas habilidades técnicas e profissionais</li>
 </ul>
 
 <hr/>
 
 <h2>Até o momento eu sei</h2>
 
-<p>
-  <b>Python</b> • <b>Java</b> • <b>JavaScript</b> • <b>React</b> • <b>PHP</b> •
-  <b>SQL</b> • <b>MySQL</b> • <b>PostgreSQL</b> • <b>HTML</b> • <b>CSS</b> •
-  <b>Docker</b> • <b>VS Code</b>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,javascript,react,php,html,css,docker,mysql,postgresql,vscode,git,github" />
 </p>
 
 <hr/>
