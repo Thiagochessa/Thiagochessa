@@ -1,59 +1,51 @@
-<h1 align="center">Hi there, I'm Thiago 👋</h1>
+<h1 align="center">Olá 👋</h1>
 
 <p align="center">
-Backend developer <br>
-Automation, data processing, scripts, internal tools, and diverse projects.
+  Meu nome é <b>Thiago</b>, sou estudante de Ciência da Computação e atualmente trabalho como
+  <b>desenvolvedor backend</b>, atuando principalmente com <b>automações</b> e
+  <b>análise de dados</b> para uma empresa do setor aeronáutico.
 </p>
 
----
+<hr/>
 
-### 👨‍💻 About me
-- 💼 Backend developer
-- ⚙️ Automation & data processing
-- 📊 Excel, scripts, internal tools
-- 🚀 Always building things to solve real problems
+<h2>Sobre mim</h2>
 
----
+<ul>
+  <li>💼 Desenvolvedor backend com foco em automações e ferramentas internas</li>
+  <li>🛠️ Desenvolvimento de projetos pessoais e soluções para uso interno da empresa</li>
+  <li>📊 Processamento e análise de dados como parte do trabalho diário</li>
+  <li>📚 Atualmente estudando JavaScript, Node.js e desenvolvimento de APIs</li>
+  <li>🎮 Interesse em computação gráfica e APIs gráficas (OpenGL, Vulkan)</li>
+  <li>🎯 Objetivo: desenvolver continuamente minhas habilidades técnicas e profissionais</li>
+</ul>
 
-### 📊 GitHub Stats
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Thiagochessa&show_icons=true&theme=radical&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thiagochessa&layout=compact&theme=radical&hide_border=true" />
+<hr/>
+
+<h2>Até o momento eu sei</h2>
+
+<p>
+  <b>Python</b> • <b>Java</b> • <b>JavaScript</b> • <b>React</b> • <b>PHP</b> •
+  <b>SQL</b> • <b>MySQL</b> • <b>PostgreSQL</b> • <b>HTML</b> • <b>CSS</b> •
+  <b>Docker</b> • <b>VS Code</b>
 </p>
 
----
+<hr/>
 
-### 🧠 My programming languages
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,cs,c,cpp,php,react,nodejs,arduino" />
-</p>
+<h2 align="center">Contribution Snake 🐍</h2>
 
----
-
-### 🎨 Tools & software
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,windows" />
-</p>
-
----
-
-### 🌐 Social links
-<p align="center">
-  <a href="https://github.com/Thiagochessa">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="mailto:thiagochessa3@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
----
-
-### 🐍 Contribution Snake
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thiagochessa/Thiagochessa/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thiagochessa/Thiagochessa/output/github-snake.svg" />
-    <img alt="github contribution snake" src="https://raw.githubusercontent.com/Thiagochessa/Thiagochessa/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)"
+            srcset="https://raw.githubusercontent.com/Thiagochessa/Thiagochessa/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+            srcset="https://raw.githubusercontent.com/Thiagochessa/Thiagochessa/output/github-snake.svg" />
+    <img alt="github contribution snake"
+         src="https://raw.githubusercontent.com/Thiagochessa/Thiagochessa/output/github-snake.svg" />
   </picture>
+</p>
+
+<hr/>
+
+<p align="center">
+  <i>Automação, dados e código bem feito para resolver problemas reais.</i>
 </p>
